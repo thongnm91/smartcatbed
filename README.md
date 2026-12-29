@@ -47,7 +47,7 @@ Force Sensing Resistor use for scale is lower accuracy.
 
 **Reference:** [Interlink Electronics FSR Integration Guide (PDF)](https://media.digikey.com/pdf/Data%20Sheets/Interlink%20Electronics.PDF/FSR_Integration_Guide.pdf)
 
-![Physical FSR Sensors](./img/fsr_sensors_photo.jpg)
+![Physical FSR Sensors](./img/fsr_sensors_photo.png)
 
 ### Test Resistance with Force
 
