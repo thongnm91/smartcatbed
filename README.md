@@ -310,3 +310,12 @@ void triggerServo() {
     analogWrite(servoPin, servoIdleAngle);
 }
 ```
+
+## RFID Antenna
+
+In the first experiment, I tried mounting the antenna on the door to read the cat's ID whenever it passed through. However, this was ineffective because it did not align with the implanted tag on the cat's skin. Therefore, I designed a larger coil and wrapped it around the door frame. With $L = 452\,\mu\text{H}$, I need to adjust the capacitance $C = 3.07\,\text{nF}$ in the circuit to resonate at $135\,\text{kHz}$.
+
+![alt text](./img/20260727_150001.png) 
+![alt text](./img/2026-12-29_081649.png) 
+![alt text](./img/2026-12-29_082254.png) 
+![alt text](./img/2026-12-29_082949.png)
